@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+backend/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Next.js
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# Environment & Secrets (NEVER commit API keys)
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env.local
+
+# Local Database & Runtime Logs
+backend/data/*.db
+backend/data/*.db-wal
+backend/data/*.db-shm
+backend/data/*.json
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
